@@ -1,6 +1,6 @@
 # Yusuf Eren Öztaş
 
-Full-stack web and desktop developer.
+developer.
 
 
 
